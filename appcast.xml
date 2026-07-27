@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Mockbird</title>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Mon, 27 Jul 2026 14:32:21 +0000</pubDate>
+            <link>https://mockbird.io</link>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/yatinbayya/mockbird/releases/download/v0.1.0/Mockbird-0.1.0.zip" length="17884073" type="application/octet-stream" sparkle:edSignature="peWr0jwqOLSq0yyY6WyLeD8xg+8QOdRZTrzfRVwMw58Ybaz4TopEpm1ezTHSnlNGRhHVUnh3r2ndk9EBE/mUAQ=="/>
+        </item>
+    </channel>
+</rss>
