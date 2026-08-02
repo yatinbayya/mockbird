@@ -17,6 +17,8 @@
 
 <p align="center">
   <a href="https://github.com/yatinbayya/mockbird/releases/latest"><strong>Download the latest version</strong></a>
+  ·
+  <a href="https://mockbird.io/legal/">Privacy &amp; Terms</a>
 </p>
 
 ## Features
@@ -42,6 +44,8 @@ Mockbird requires macOS 15 or later on Apple silicon.
 ## Privacy
 
 Captured traffic stays on your Mac unless you explicitly copy, export, share, or replay it. Mockbird sends limited anonymous product analytics, but never sends intercepted URLs, headers, bodies, cookies, tokens, or certificate data.
+
+Read the complete [Privacy Policy and Terms of Use](LEGAL.md).
 
 Only inspect traffic from apps, devices, and services you own or are authorized to test.
 
