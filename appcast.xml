@@ -3,13 +3,13 @@
     <channel>
         <title>Mockbird</title>
         <item>
-            <title>0.1.1</title>
-            <pubDate>Wed, 29 Jul 2026 12:18:26 +0000</pubDate>
+            <title>0.1.2</title>
+            <pubDate>Sun, 02 Aug 2026 19:01:03 +0000</pubDate>
             <link>https://mockbird.io</link>
-            <sparkle:version>2</sparkle:version>
-            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/yatinbayya/mockbird/releases/download/v0.1.1/Mockbird-0.1.1.zip" length="18949952" type="application/octet-stream" sparkle:edSignature="vGDVUJrFlx89DmpD2Rv4aQQw2ff37TdCRocW/tY6GcEvNKdrZ4/pBR2rYuSrPZ7BBCVYkr2PySYTAfWEoLF3Aw=="/>
+            <enclosure url="https://github.com/yatinbayya/mockbird/releases/download/v0.1.2/Mockbird-0.1.2.dmg" length="19112749" type="application/octet-stream" sparkle:edSignature="1AXEdslLboNSaYsGrBFxkeblGI1CGo33odXOlAfCszjUkK9jyLTBYFesy/yU/iibwz+PFQoWn6Fdw19r/oULAg=="/>
         </item>
     </channel>
 </rss>
