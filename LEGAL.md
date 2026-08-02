@@ -40,7 +40,7 @@ Mockbird does not sell personal information and does not share captured traffic 
 
 Captures can contain credentials and personal information. Protect your Mac, remove secrets before sharing diagnostics, and store exported HAR files and support bundles securely. Only inspect systems and traffic you own or are authorized to test.
 
-You can delete locally stored data at any time. For privacy questions or requests concerning information controlled by Mockbird, email [privacy@mockbird.io](mailto:privacy@mockbird.io). Do not send captured traffic, credentials, or secrets by email.
+You can delete locally stored data at any time. For privacy questions or requests concerning information controlled by Mockbird, [open a GitHub issue](https://github.com/yatinbayya/mockbird/issues/new) and request a private contact channel. Do not include personal information, captured traffic, credentials, or secrets in a public issue.
 
 Depending on where you live, you may have rights to access, correct, delete, or restrict certain personal information. Mockbird will respond to applicable requests after reasonable verification.
 
@@ -88,4 +88,4 @@ Nothing in these terms excludes liability or remedies that cannot be excluded un
 
 Your license ends if you materially violate these terms. On termination, stop using and delete copies of Mockbird except where retention is permitted by law. Provisions that by their nature should survive will survive.
 
-This document may be updated as Mockbird changes. The effective date will be revised when material changes are published. Questions can be sent to [privacy@mockbird.io](mailto:privacy@mockbird.io).
+This document may be updated as Mockbird changes. The effective date will be revised when material changes are published. For questions, [open a GitHub issue](https://github.com/yatinbayya/mockbird/issues/new) without including private or sensitive information.
