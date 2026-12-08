@@ -9,7 +9,7 @@
             <sparkle:version>4</sparkle:version>
             <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/yatinbayya/mockbird/releases/download/v0.1.3/Mockbird-0.1.3.dmg" length="19122246" type="application/octet-stream" sparkle:edSignature="GSrG23K78QS26ymkJso0cjK9vL0hrbeqr2imA5FGCNhzLBzsMTmXIIsA1IRzUVjQfWcVYy/0Jh0tPDwGq1drBg=="/>
+            <enclosure url="https://github.com/yatinbayya/mockbird/releases/download/v0.1.3/Mockbird.dmg" length="19122246" type="application/octet-stream" sparkle:edSignature="GSrG23K78QS26ymkJso0cjK9vL0hrbeqr2imA5FGCNhzLBzsMTmXIIsA1IRzUVjQfWcVYy/0Jh0tPDwGq1drBg=="/>
         </item>
     </channel>
 </rss>
